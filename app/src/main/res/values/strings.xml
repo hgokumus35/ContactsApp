@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ContactsApp</string>
+
+    <string name="contacts_yes_text">Yes</string>
+    <string name="contacts_no_text">No</string>
+    <string name="contacts_delete_text">Delete</string>
+    <string name="contacts_contacts_text">Contacts</string>
+    <string name="contacts_new_contact_text">New Contact</string>
+    <string name="contacts_edit_contact_text">Edit Contact</string>
+    <string name="contacts_delete_contact_text">Delete Contact</string>
+    <string name="contacts_no_results_text">No Results</string>
+    <string name="contacts_clear_all_text"><u>Clear All</u></string>
+    <string name="contacts_search_history_text">SEARCH HISTORY</string>
+    <string name="contacts_search_top_name_matches_text">TOP NAME MATCHES</string>
+    <string name="contacts_search_no_result_info_text">The user you are looking for could not be found.</string>
+    <string name="contacts_camera_text">Camera</string>
+    <string name="contacts_gallery_text">Gallery</string>
+    <string name="contacts_sure_to_delete_text">Are you sure you want to delete this contact?</string>
+    <string name="contacts_search_placeholder_text">Search by name</string>
+    <string name="contacts_no_contacts_title_text">No Contacts</string>
+    <string name="contacts_no_contacts_info_text">Contacts you\'ve added will appear here.</string>
+    <string name="contacts_no_contacts_create_new_contact_text">Create New Contact</string>
+    <string name="contacts_add_photo_text">Add Photo</string>
+    <string name="contacts_change_photo_text">Change Photo</string>
+    <string name="contacts_first_name_text">First Name</string>
+    <string name="contacts_last_name_text">Last Name</string>
+    <string name="contacts_phone_number_text">Phone Number</string>
+    <string name="contacts_cancel_text">Cancel</string>
+    <string name="contacts_done_text">Done</string>
+    <string name="contacts_all_done_text">All Done!</string>
+    <string name="contacts_new_contact_saved_text">New contact saved 🎉</string>
+    <string name="contacts_save_to_my_phone_contact_text">Save to My Phone Contact</string>
+    <string name="contacts_already_saved_text">This contact is already saved your phone.</string>
+    <string name="contacts_user_is_deleted_text">User is deleted!</string>
+    <string name="contacts_user_is_updated_text">User is updated!</string>
+    <string name="contacts_user_is_added_to_your_phone_text">User is added to your phone!</string>
+</resources>
